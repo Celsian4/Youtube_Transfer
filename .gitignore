@@ -1,0 +1,7 @@
+.DS_Store
+videos/
+video metadata/
+playlists/
+client_secrets.json
+transfer.py-oauth2.json
+uploaded.txt
